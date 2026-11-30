@@ -2,6 +2,6 @@
 
 int main() {
     printf("CProject2 - main.c\n");
-    printf("B同学添加的代码\n");
+    printf("Added by Student B.\n");
     return 0;
 }
